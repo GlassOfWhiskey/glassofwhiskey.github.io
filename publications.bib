@@ -1,3 +1,106 @@
+@inproceedings{2026:escience:prg32,
+  author       = {Raffaele Montella and
+                  Simone Boscaglia and
+                  Ivan Cafiero and
+                  Dario Caramiello and
+                  Paola Barra and
+                  Iacopo Colonnelli and
+                  Marco Lapegna},
+  author+an    = {6=highlight},
+  title        = {{PRG32:} {A} Retro-Gaming Platform for Teaching {RISC-V} Programming
+                  in Higher Education},
+  booktitle    = {{IEEE} International Conference on eScience, eScience 2026},
+  location     = {Naples, Italy},
+  pages        = {148--155},
+  publisher    = {{IEEE}},
+  month        = sep,
+  year         = {2026},
+  url          = {https://iris.unito.it/retrieve/3ef792e7-6de4-4aab-9629-27d5bd3a97f3/PRG32_Preprint.pdf},
+  doi          = {10.1109/ESCIENCE70237.2026.00025},
+  keywords     = {conference},
+  abstract     = {This work introduces PRG32, an open-source retro-gaming platform for teaching RISC-V assembly and C programming in undergraduate computer architecture and systems courses. Unlike instruction-level simulators or HDL-focused platforms, PRG32 runs native RV32IMAC machine code on the Espressif ESP32-C6, a commercially available microcontroller, while exposing a minimal, stable programming interface built around the traditional \texttt{init}/\texttt{update}/\texttt{draw} game loop. The platform includes embedded firmware, a \texttt{.prg32} cartridge format and toolchain, a QEMU-based desktop emulator, and a Cartridge Store server providing app-store-style distribution, multiplayer relay, score tracking, and frame-level metrics collection. Games and demos are authored in either RISC-V assembly or C against the same runtime API, enabling direct comparison between assembly and C implementations. A built-in performance harness records per-frame update, draw, and present timings at 1\,\textmu{}s resolution and exports structured JSON for reproducible classroom experiments. Evaluation on physical hardware across five synthetic workloads shows that display updates operate within 1.3\% of the theoretical SPI bandwidth limit, while CPU-intensive workloads sustain 18.5–23.7 fps. Memory usage remains stable throughout execution, indicating leak-free operation. The complete ecosystem, including firmware, tooling, distribution infrastructure, and laboratory materials, is released under the MIT License to facilitate adoption in computer architecture and systems education.}  
+}
+
+@inproceedings{2026:escience:mrs,
+  author       = {Alberto Mulone and
+                  Iacopo Colonnelli and
+                  Marco Edoardo Santimaria and
+                  Marco Aldinucci and
+                  Michela Taufer},
+  author+an    = {2=highlight},
+  title        = {Quantifying reusability in scientific workflows},
+  booktitle    = {{IEEE} International Conference on eScience, eScience 2026},
+  location     = {Naples, Italy},
+  pages        = {778--779},
+  publisher    = {{IEEE}},
+  month        = sep,
+  year         = {2026},
+  url          = {https://iris.unito.it/retrieve/696d8764-7c56-43c3-96d5-3703770868aa/escience_2026___poster_A.pdf},
+  doi          = {10.1109/ESCIENCE70237.2026.00116},
+  keywords     = {poster},
+  abstract     = {Curated workflow catalogs are central to modern scientific computing, yet the reuse of existing components remains surprisingly limited. This challenge is further amplified by AI coding assistants, which frequently generate custom logic from scratch because their optimization objectives do not explicitly reward component reuse. This work introduces a unified framework for evaluating, recommending, and adapting reusable workflow components for both human developers and AI agents. At its core is the Missed Reuse Score (MRS), a novel metric that estimates the extent to which a workflow step represents a missed opportunity to reuse an existing catalog component. An empirical analysis of community Nextflow pipelines shows that 76\% of process steps are custom-built. However, 29\% of all process steps have MRS values exceeding 0.5, indicating a greater-than-even likelihood of missed reuse opportunities. We also propose MRS-centered AI-assisted workflow composition tools, graph-based recommenders, and automated adapters to help users realize this reuse potential in practice.}
+}
+
+@inproceedings{2026:escience:coworker,
+  author       = {Iacopo Colonnelli and
+                  Marco Aldinucci and
+                  Gabriel Antoniu and
+                  Rosa M. Badia and
+                  Sara Bozzi and
+                  Silvina Ca{\'{\i}}no{-}Lores and
+                  Barbara Cantalupo and
+                  Michael R. Crusoe and
+                  Sagar Dolas and
+                  Rosa Filgueira and
+                  Daniele Gregori and
+                  Tim Kok and
+                  Jakob L{\"{u}}ttgau and
+                  Giuseppe Melfi and
+                  Raffaele Montella and
+                  Alberto Mulone and
+                  Silvana Muscella and
+                  Simone Rizzo and
+                  Roberto Rocco and
+                  Marco Edoardo Santimaria and
+                  Gabriella Scipione and
+                  Ra{\"{u}}l Sirvent and
+                  Giuseppe Trotta and
+                  Marius van den Beek and
+                  Marco Verdicchio},
+  author+an    = {1=highlight},
+  title        = {The European Centre of Excellence on Workflow Orchestration, Regularisation,
+                  Knowledge Enablement, and Retrospection},
+  booktitle    = {{IEEE} International Conference on eScience, eScience 2026},
+  location     = {Naples, Italy},
+  pages        = {724--731},
+  publisher    = {{IEEE}},
+  month        = sep,
+  year         = {2026},
+  url          = {https://iris.unito.it/retrieve/94f26504-7a62-4d00-8c9c-e9fc3b8670f8/eScience_2026___CoWORKER.pdf},
+  doi          = {10.1109/ESCIENCE70237.2026.00097},
+  keywords     = {conference},
+  abstract     = {The Centre of Excellence on Workflow Orchestration, Regularisation, Knowledge Enablement, and Retrospection (CoWORKER) is a European cross-disciplinary competence centre for large-scale scientific workflows that aims to improve the productivity, portability, and sustainability of complex HPCand AI-enabled applications. By integrating technical services, co-design activities, training, and community-driven standards, CoWORKER will support the complete workflow lifecycle across heterogeneous computing environments, including HPC, cloud, AI, and quantum platforms. The initiative promotes interoperability, reproducibility, and open software ecosystems while strengthening European digital sovereignty. Through collaboration with the EuroHPC ecosystem and the broader scientific community, CoWORKER seeks to accelerate workflow adoption, software modernisation, and the long-term impact of workflow-based scientific applications.}
+}
+
+@inproceedings{2026:escience:pycapio,
+  author       = {Marco Edoardo Santimaria and
+                  Rosa Filgueira and
+                  Iacopo Colonnelli and
+                  Marco Aldinucci},
+  author+an    = {3=highlight},
+  title        = {PyCAPIO - Transparent Streaming in File-Based Python Workflows},
+  booktitle    = {{IEEE} International Conference on eScience, eScience 2026, Naples},
+  pages        = {291--300},
+  publisher    = {{IEEE}},
+  month        = sep,
+  year         = {2026},
+  location     = {Naples, Italy},
+  url          = {https://iris.unito.it/retrieve/a44c87fa-feaa-4af2-ba8f-586fc23b78ae/eScience_2026___pycapio.pdf},
+  doi          = {10.1109/ESCIENCE70237.2026.00042},
+  keywords     = {conference},
+  abstract     = {This work introduces PyCAPIO, a new Python module that transparently improves the performance of file-based Python workflows by avoiding slow disk I/O and enabling work-flow steps to stream data through memory. PyCAPIO interfaces the Python interpreter directly with the CAPIO middleware, eliminating the need for syscall interception. This simplifies the integration of streaming capabilities into Python workflows and provides native bindings for the CAPIO-CL coordination language, making the CAPIO methodology easier to adopt. In addition, removing syscall interception enables support for RISC-V, ARM, and potentially any Linux-based CPU architecture that supports Python. Using both synthetic benchmarks and two real-world workflows (a scientific workflow and an AI-focused workflow), we show that PyCAPIO delivers performance comparable to, or better than, the existing CAPIO approach for Python workflows.}
+}
+
 @article{2026:jlamp:klaim,
   author       = {Marco Aldinucci and
                   Andrea Bracciali and
@@ -461,7 +564,7 @@
   number       = {2},
   pages        = {10},
   doi          = {10.1007/s10766-025-00789-0},
-  isbn         = {1573-7640},
+  issn         = {1573-7640},
   url          = {https://iris.unito.it/retrieve/394564b0-5c77-402c-8192-0aa8bc0114d8/s10766-025-00789-0.pdf},
   keywords     = {journal},
   author+an    = {3=highlight},
@@ -769,7 +872,7 @@
   year         = {2023},
   month        = may,
   doi          = {10.1145/3587135.3592211},
-  isbn         = {979-8-4007-0140-5/23/05},
+  isbn         = {979-8-4007-0140-5},
   url          = {https://iris.unito.it/retrieve/48e6d221-afbe-44ed-bb65-dec6ce605526/3587135.3592211.pdf},
   publisher    = {{ACM}},
   address      = {Bologna, Italy},
