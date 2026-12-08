@@ -1,5 +1,16 @@
 awards:
   - year:        2026
+    title:       "FGCS Fall 2026 Editors' Choice"
+    org:         "Future Generation Computer Systems editors"
+    description: >-
+      Twice a year, the editorial board of the journal Future Generation
+      Computer Systems selects a set of papers for the Editors' Choice.
+      Selected papers have recently been published in the FGCS journal and are
+      capturing the attention of readers. My article titled "A terminology
+      for scientific workflow systems" has been included in the Fall 2026
+      Editors' Choice list.  
+  
+  - year:        2026
     title:       "TCHPC Early Career Researchers Award for Excellence in High Performance Computing"
     org:         "IEEE Computer Society Technical Community on High Performance Computing (TCHPC)"
     description: >-
