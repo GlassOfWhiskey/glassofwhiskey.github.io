@@ -98,6 +98,27 @@ teaching:
   mentorships:
     - year:        "2025/2026"
       role:        Supervisor
+      kind:        "Professional Master's final project"
+      topic:       "Transparent Interception of io_uring in the CAPIO I/O Middleware"
+      institution: "Scuola Internazionale Superiore di Studi Avanzati (SISSA)"
+      student:     "José Emilio Gordillo De León"
+      abstract: >-
+        This thesis extends CAPIO to support Linux’s io_uring interface, enabling
+        applications that use asynchronous I/O to benefit from CAPIO’s transparent
+        file-streaming capabilities without modifying their source code. The proposed
+        CAPIO-uring design intercepts and manages application I/O through user-owned
+        memory rings, executing operations on CAPIO files through its existing data
+        paths while forwarding other operations to the kernel to preserve native behavior.
+        The implementation passes existing CAPIO test suites and 52 targeted correctness
+        checks, while maintaining streaming performance benefits and introducing low
+        overhead for ring operations. However, experiments reveal significant performance
+        limitations for positioned reads, which achieve only 11% of the bandwidth of POSIX
+        reads due to additional server communication and client-cache bypasses. The
+        evaluation also identifies potential protocol improvements and several CAPIO server
+        defects, most of which have been fixed upstream.
+
+    - year:        "2025/2026"
+      role:        Supervisor
       kind:        "Bachelor's thesis"
       topic:       "Design and Development of a Kubernetes CSI Driver Based on CAPIO"
       institution: "University of Turin"
@@ -315,6 +336,20 @@ teaching:
       topic:       "SNV Analysis Workflow in CWL, with hybrid deployment on HPC and local using StreamFlow"
       institution: "Università Campus Bio-Medico di Roma"
       student:     "Stefano Marangoni"
+      abstract: >-
+        This thesis presents the development and evaluation of a portable workflow for germline
+        single-nucleotide variant (SNV) analysis from Whole Genome Sequencing (WGS) data, following
+        GATK best practices. The workflow is implemented using the Common Workflow Language (CWL) and
+        StreamFlow, enabling hybrid execution across HPC and local environments. It integrates NVIDIA
+        Clara Parabricks to accelerate read alignment and variant calling through GPU-based processing,
+        followed by variant filtration with GATK and functional annotation using SnpEff. The pipeline is
+        evaluated using the HG002 Genome in a Bottle reference dataset, assessing both execution time and
+        variant-calling accuracy against the validated truth set. Results show a substantial reduction in
+        execution time, from 38 hours with the traditional CPU-based approach to 6 hours and 40 minutes
+        with two NVIDIA V100 GPUs, and approximately 4.5 hours with NVIDIA A100 GPUs, achieving speed-ups
+        of up to 8.44×. Benchmarking also demonstrates high accuracy, with F1-scores around 0.99 for SNVs
+        and INDELs. These results highlight the potential of GPU-accelerated, hybrid workflows to improve
+        the efficiency and accessibility of genomic analysis, particularly in clinical environments.
 
     - year:        "2023/2024"
       role:        Co-supervisor
